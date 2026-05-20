@@ -1,4 +1,5 @@
-// Day 0: Basic input/output in Java (Hello World + user input)
+// HackerRank Day 1: Input and Output
+// Reading a string input and printing "Hello, World." followed by user input
 import java.util.*;
 
 public class Solution {
