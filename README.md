@@ -1,20 +1,22 @@
-# Coding Practice 
+# Coding Practice
 
-This repository contains my coding practice and problem-solving exercises.
+This repository contains my solutions to the HackerRank 30 Days of Code challenge and other coding practice problems.
+
+The goal of this practice is to strengthen my fundamentals in Java, improve problem-solving skills, and build consistency in coding.
 
 ## Goals
-- Improve problem-solving skills
-- Build consistency in coding
-- Strengthen DSA fundamentals
-- Prepare for technical interviews
+- Improve problem-solving skills  
+- Build consistency in coding  
+- Strengthen DSA fundamentals  
+- Prepare for technical interviews  
 
 ## Language
-- Java
+- Java  
 
 ## Platforms
-- HackerRank
-- LeetCode
-- Geeks for Geeks
+- HackerRank  
+- LeetCode  
+- GeeksforGeeks  
 
 ## Progress
 Regularly solving and updating coding challenges.
