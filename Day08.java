@@ -1,4 +1,4 @@
-// Day __ of HackerRank: Arrays DS challenge
+// Day 8 of HackerRank: Arrays DS challenge
 // Print the elements of an integer array in reverse order using array traversal
 import java.io.*;
 import java.math.*;
