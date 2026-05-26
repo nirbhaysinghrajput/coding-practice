@@ -1,4 +1,4 @@
-// Day 05 - HackerRank String Challenge
+// Day 7 - HackerRank String Challenge
 // Printed even-indexed and odd-indexed characters using loops in Java
 import java.io.*;
 import java.util.*;
