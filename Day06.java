@@ -1,4 +1,4 @@
-// Day 5 HackerRank: Loops - printing first 10 multiples of a given number using a for loop
+// Day 6 HackerRank: Loops - printing first 10 multiples of a given number using a for loop
 // Demonstrates basic iteration and formatted output in Java using BufferedReader input
 import java.io.*;
 import java.math.*;

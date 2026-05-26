@@ -27,15 +27,6 @@ It mainly includes HackerRank 30 Days of Code challenges along with other Data S
 ## Challenge Source
 - HackerRank: 30 Days of Code
 
-## Progress
-- Day 1: Completed
-- Day 2: Completed
-- Day 3: Completed
-- Day 4: Completed (Class vs Instance)
-- Day 5: Completed (Loops)
-
-More solutions will be added regularly.
-
 ## Branch Info
 - `main` → Stable repository version
 - `hacker_rank` → Daily HackerRank solutions
