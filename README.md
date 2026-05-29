@@ -2,7 +2,8 @@
 
 This repository contains my coding practice and problem-solving solutions in Java.
 
-It mainly includes HackerRank 30 Days of Code challenges along with other Data Structures & Algorithms problems from different platforms.
+Currently it includes., HackerRank 30 Days of Code challenges
+Upcoming., Data Structures & Algorithms problems from different platforms.
 
 ## Purpose
 - Improve Java fundamentals
@@ -13,7 +14,6 @@ It mainly includes HackerRank 30 Days of Code challenges along with other Data S
 
 ## Structure
 - Each problem is organized by day or topic
-- HackerRank solutions are stored separately
 - Each solution includes clean code and basic comments for understanding
 
 ## Language Used
@@ -23,6 +23,7 @@ It mainly includes HackerRank 30 Days of Code challenges along with other Data S
 - HackerRank
 - LeetCode
 - GeeksforGeeks
+- CodeChef
 
 ## Challenge Source
 - HackerRank: 30 Days of Code
