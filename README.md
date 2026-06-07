@@ -1,33 +1,38 @@
-# Coding Practice Repository
+Coding Practice Repository
+This repository contains my coding practice and problem-solving solutions implemented in Java. It currently includes solutions for the HackerRank "30 Days of Code" challenge, with plans to expand into a broader collection of Data Structures and Algorithms problems from multiple platforms.
 
-This repository contains my coding practice and problem-solving solutions in Java.
+Purpose
+Strengthen core Java fundamentals
 
-Currently it includes., HackerRank 30 Days of Code challenges
-Upcoming., Data Structures & Algorithms problems from different platforms.
+Enhance problem-solving and analytical skills
 
-## Purpose
-- Improve Java fundamentals
-- Strengthen problem-solving skills
-- Build consistency in daily coding practice
-- Prepare for technical interviews
-- Build a strong DSA foundation
+Maintain consistency through daily coding practice
 
-## Structure
-- Each problem is organized by day or topic
-- Each solution includes clean code and basic comments for understanding
+Prepare effectively for technical interviews
 
-## Language Used
-- Java
+Build a solid foundation in Data Structures and Algorithms
 
-## Platforms
-- HackerRank
-- LeetCode
-- GeeksforGeeks
-- CodeChef
+Structure
+Problems are organized by day (for challenges) or by topic
 
-## Challenge Source
-- HackerRank: 30 Days of Code
+Each solution is written with clean, readable code and includes basic comments for clarity
 
-## Branch Info
-- `main` → Stable repository version
-- `hacker_rank` → Daily HackerRank solutions
+Language
+Java
+
+Platforms Covered
+HackerRank
+
+LeetCode
+
+GeeksforGeeks
+
+CodeChef
+
+Challenge Source
+HackerRank: 30 Days of Code
+
+Branch Information
+main: Stable version of the repository
+
+hacker_rank: Contains daily HackerRank challenge solutions
