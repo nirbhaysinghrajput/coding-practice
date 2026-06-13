@@ -1,33 +1,45 @@
 # Coding Practice Repository
 
-This repository contains my coding practice and problem-solving solutions in Java.
+A collection of my Java coding practice and problem-solving solutions from various coding platforms. This repository serves as a record of my learning journey and continuous improvement in programming and problem-solving.
 
-Currently it includes., HackerRank 30 Days of Code challenges
-Upcoming., Data Structures & Algorithms problems from different platforms.
+## About
 
-## Purpose
-- Improve Java fundamentals
+Currently, this repository contains solutions for the HackerRank **30 Days of Code** challenge. It will continue to grow with Data Structures and Algorithms (DSA) problems and coding challenges from different platforms.
+
+## Goals
+
+- Improve Java programming fundamentals
 - Strengthen problem-solving skills
-- Build consistency in daily coding practice
-- Prepare for technical interviews
-- Build a strong DSA foundation
+- Maintain consistency through regular coding practice
+- Prepare for technical interviews and coding assessments
+- Build a strong foundation in Data Structures and Algorithms
 
-## Structure
-- Each problem is organized by day or topic
-- Each solution includes clean code and basic comments for understanding
+## Repository Structure
 
-## Language Used
+- Solutions are organized by challenge, topic, or platform
+- Code is written with readability and simplicity in mind
+- Comments are included where necessary for better understanding
+
+## Language
+
 - Java
 
 ## Platforms
+
 - HackerRank
 - LeetCode
 - GeeksforGeeks
 - CodeChef
 
-## Challenge Source
-- HackerRank: 30 Days of Code
+## Current Focus
 
-## Branch Info
-- `main` → Stable repository version
-- `hacker_rank` → Daily HackerRank solutions
+- HackerRank – 30 Days of Code
+
+## Branches
+
+- `main` – Stable and updated version of the repository
+- `hacker_rank` – Solutions for the HackerRank 30 Days of Code challenge
+
+---
+
+This repository showcases my dedication to learning, practicing, and improving my coding and problem-solving abilities through consistent effort.
